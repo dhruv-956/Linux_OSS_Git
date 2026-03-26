@@ -1,8 +1,8 @@
 # The Open Source Audit: Git
 
 **Course:** Open Source Software (NGMC) | VIT Bhopal University | AY 2025-26  
-**Student:** Azhaan Ali Siddiqui | Registration No. 24BSA10234  
-**Email:** azhaan.24bsa10234@vitbhopal.ac.in  
+**Student:** Dhruv Jagdish Ghongade | Registration No. 24BAS10009  
+**Email:** dhruv.24bas10009@vitbhopal.ac.in  
 **License:** GNU General Public License v2.0  
 **Submission Date:** 24th March 2026  
 
@@ -117,7 +117,7 @@ Detailed usage examples and argument descriptions are available inside each scri
 1. GNU Project. The Free Software Definition. https://www.gnu.org/philosophy/free-sw.html
 2. Open Source Initiative. The Open Source Definition. https://opensource.org/osd
 3. Raymond, E.S. The Cathedral and the Bazaar. http://catb.org/~esr/writings/cathedral-bazaar/
-4. Git Source Repository and COPYING file. https://github.com/git/git
+4. Git Source Repository and COPYING file. https://github.com/dhruv-956/Linux_OSS_Git
 5. Software Freedom Conservancy. https://sfconservancy.org/
 6. Git Reference Manual. https://git-scm.com/docs
 7. SPDX License List. https://spdx.org/licenses/
